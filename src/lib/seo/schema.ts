@@ -141,7 +141,7 @@ export function solutionsFaq(lang: Lang) {
     return {
         '@context': 'https://schema.org',
         '@type': 'FAQPage',
-        '@id': `${l(lang, '/soluciones')}/#faq`,
+        '@id': `${l(lang, '/soluciones')}#faq`,
         inLanguage: lang,
         mainEntity: [items[2], items[3]].map((item) => ({
             '@type': 'Question',
@@ -200,7 +200,7 @@ export function projectsItemList(lang: Lang) {
         '@graph': [
             {
                 '@type': 'CollectionPage',
-                '@id': `${page}/#cases`,
+                '@id': `${page}#cases`,
                 url: page,
                 name: lang === 'es' ? 'Casos de Éxito' : 'Case Studies',
                 inLanguage: lang,
@@ -235,7 +235,7 @@ export function contactPage(lang: Lang) {
     return {
         '@context': 'https://schema.org',
         '@type': 'ContactPage',
-        '@id': `${l(lang, '/contacto')}/#contact`,
+        '@id': `${l(lang, '/contacto')}#contact`,
         url: l(lang, '/contacto'),
         name: lang === 'es' ? 'Contacto — Khannda' : 'Contact — Khannda',
         inLanguage: lang,

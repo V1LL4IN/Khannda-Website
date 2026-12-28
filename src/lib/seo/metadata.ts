@@ -170,6 +170,22 @@ export function pageMetadata(lang: Lang, path: PagePath): Metadata {
     return { title, description, ...social(lang, path) };
 }
 
+/**
+ * Metadata de los 404. Sin esto heredan la del root layout: canonical,
+ * hreflang y og:url de la home. `null` borra lo heredado (omitir el campo no).
+ * `robots: null` porque Next ya emite `noindex` en toda respuesta 404.
+ */
+export function notFoundMetadata(lang: Lang): Metadata {
+    return {
+        title: lang === 'es' ? 'Página no encontrada' : 'Page not found',
+        description: null,
+        alternates: null,
+        openGraph: null,
+        twitter: null,
+        robots: null,
+    };
+}
+
 /** Metadata del root layout de cada idioma (incluye la de la home). */
 export function rootMetadata(lang: Lang): Metadata {
     const verification = {
