@@ -23,12 +23,6 @@ export const PEEK = {
     ease: 'expo.out',
 } as const;
 
-/** Cursor custom (lag del follower) */
-export const CURSOR = {
-    duration: 0.6,
-    ease: 'power3',
-} as const;
-
 /** Reveal del hero (líneas enmascaradas) */
 export const HERO = {
     duration: 0.9,
