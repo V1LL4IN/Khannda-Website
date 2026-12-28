@@ -1,5 +1,8 @@
 // 404 en español — HTTP 404 real, con navegación de recuperación.
 import Link from 'next/link';
+import { notFoundMetadata } from '@/lib/seo/metadata';
+
+export const metadata = notFoundMetadata('es');
 
 export default function NotFound() {
     return (
